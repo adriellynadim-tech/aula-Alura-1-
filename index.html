@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MedCare | Clínica Médica</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            🩺 MedCare
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#consulta">Consulta</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="inicio" id="inicio">
+
+            <div class="inicio-texto">
+
+                <span>CLÍNICA MÉDICA</span>
+
+                <h1>
+                    Sua saúde em
+                    <strong>boas mãos</strong>
+                </h1>
+
+                <p>
+                    Atendimento médico de qualidade,
+                    cuidado personalizado e facilidade
+                    para agendar sua consulta.
+                </p>
+
+                <button onclick="irParaConsulta()">
+                    Agendar consulta
+                </button>
+
+            </div>
+
+            <div class="inicio-imagem">
+                👨‍⚕️
+            </div>
+
+        </section>
+
+
+        <section class="servicos" id="servicos">
+
+            <h2>Nossos serviços</h2>
+
+            <p class="subtitulo">
+                Cuidamos de você em todas as etapas.
+            </p>
+
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="icone">👨‍⚕️</div>
+
+                    <h3>Clínica Geral</h3>
+
+                    <p>
+                        Consultas e acompanhamento
+                        médico geral.
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <div class="icone">❤️</div>
+
+                    <h3>Cardiologia</h3>
+
+                    <p>
+                        Cuidados especializados
+                        para a saúde do coração.
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <div class="icone">🧠</div>
+
+                    <h3>Neurologia</h3>
+
+                    <p>
+                        Avaliação e acompanhamento
+                        neurológico.
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <div class="icone">🦴</div>
+
+                    <h3>Ortopedia</h3>
+
+                    <p>
+                        Tratamento e prevenção
+                        de problemas musculares.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="consulta" id="consulta">
+
+            <h2>Agende sua consulta</h2>
+
+            <form id="formConsulta">
+
+                <label>Nome completo</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+
+                <label>E-mail</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+
+                <label>Especialidade</label>
+
+                <select id="especialidade" required>
+
+                    <option value="">
+                        Selecione uma especialidade
+                    </option>
+
+                    <option>
+                        Clínica Geral
+                    </option>
+
+                    <option>
+                        Cardiologia
+                    </option>
+
+                    <option>
+                        Neurologia
+                    </option>
+
+                    <option>
+                        Ortopedia
+                    </option>
+
+                </select>
+
+
+                <label>Data</label>
+
+                <input
+                    type="date"
+                    id="data"
+                    required
+                >
+
+
+                <label>Horário</label>
+
+                <select id="horario" required>
+
+                    <option value="">
+                        Selecione o horário
+                    </option>
+
+                    <option>08:00</option>
+                    <option>09:00</option>
+                    <option>10:00</option>
+                    <option>11:00</option>
+                    <option>14:00</option>
+                    <option>15:00</option>
+                    <option>16:00</option>
+                    <option>17:00</option>
+
+                </select>
+
+
+                <button type="submit">
+                    Confirmar consulta
+                </button>
+
+
+                <div id="mensagem"></div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <h3>🩺 MedCare</h3>
+
+        <p>
+            Cuidando da sua saúde todos os dias.
+        </p>
+
+        <p>
+            © 2026 MedCare
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,438 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5fbfc;
+    color: #263238;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+    height: 75px;
+
+    padding: 0 8%;
+
+    background: #087f7f;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    margin-left: 25px;
+
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b8ffff;
+}
+
+
+/* =========================
+   INÍCIO
+========================= */
+
+.inicio {
+
+    min-height: 550px;
+
+    padding: 70px 8%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e4ffff,
+            #ffffff
+        );
+}
+
+.inicio-texto {
+    max-width: 600px;
+}
+
+.inicio-texto span {
+    color: #087f7f;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.inicio-texto h1 {
+
+    font-size: 55px;
+
+    margin: 15px 0;
+
+    color: #183b3b;
+}
+
+.inicio-texto h1 strong {
+    color: #087f7f;
+}
+
+.inicio-texto p {
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+button {
+
+    border: none;
+
+    background: #087f7f;
+
+    color: white;
+
+    padding: 15px 28px;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #056060;
+}
+
+.inicio-imagem {
+
+    width: 300px;
+
+    height: 300px;
+
+    border-radius: 50%;
+
+    background: #c9f5f5;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 130px;
+}
+
+
+/* =========================
+   SERVIÇOS
+========================= */
+
+.servicos {
+
+    padding: 70px 8%;
+
+    text-align: center;
+}
+
+.servicos h2 {
+
+    font-size: 35px;
+
+    color: #087f7f;
+
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+
+    color: #666;
+
+    margin-bottom: 40px;
+}
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.card {
+
+    background: white;
+
+    padding: 30px 20px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(0,0,0,0.12);
+}
+
+.icone {
+
+    font-size: 50px;
+
+    margin-bottom: 15px;
+}
+
+.card h3 {
+
+    color: #087f7f;
+
+    margin-bottom: 10px;
+}
+
+.card p {
+
+    color: #666;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   CONSULTA
+========================= */
+
+.consulta {
+
+    padding: 70px 20px;
+
+    background: #e7f8f8;
+}
+
+.consulta h2 {
+
+    text-align: center;
+
+    color: #087f7f;
+
+    margin-bottom: 30px;
+
+    font-size: 35px;
+}
+
+form {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+}
+
+label {
+
+    display: block;
+
+    font-weight: bold;
+
+    margin-bottom: 7px;
+}
+
+input,
+select {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-bottom: 20px;
+
+    border:
+        1px solid #ccc;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+
+    outline: none;
+
+    border-color: #087f7f;
+}
+
+form button {
+
+    width: 100%;
+}
+
+#mensagem {
+
+    display: none;
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background: #d8f7e7;
+
+    color: #176b45;
+
+    border-radius: 8px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+
+    background: #073f3f;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 35px;
+}
+
+footer h3 {
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+
+footer p {
+
+    margin-top: 8px;
+
+    color: #d4eeee;
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 900px) {
+
+    .inicio {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 40px;
+    }
+
+    .inicio-texto h1 {
+        font-size: 40px;
+    }
+
+    .cards {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+
+        height: auto;
+
+        padding: 20px;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    nav a {
+
+        margin: 0 7px;
+
+        font-size: 14px;
+    }
+
+    .inicio {
+
+        padding: 50px 20px;
+    }
+
+    .inicio-imagem {
+
+        width: 220px;
+
+        height: 220px;
+
+        font-size: 90px;
+    }
+
+    .cards {
+
+        grid-template-columns: 1fr;
+    }
+
+    form {
+
+        padding: 25px;
+    }
+}
